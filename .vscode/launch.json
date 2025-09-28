@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-AtencionApplication<atencion>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.insalud.atencion.AtencionApplication",
+            "projectName": "atencion",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

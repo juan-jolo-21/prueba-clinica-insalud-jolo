@@ -1,0 +1,28 @@
+{
+    "id": 7,
+    "fecha": "2025-10-01",
+    "motivo": "motivo-atención-27",
+    "paciente": {
+        "id": 21,
+        "persona": {
+            "nombres": "cecilia gabriela",
+            "apellido_paterno": "cilloniz",
+            "apellido_materno": "valenzuela",
+            "email": "cecilia.cilloniz@insalud.pe",
+            "celular": "901333333"
+        },
+        "estado": "activo"
+    },
+    "medico": {
+        "id": 8,
+        "persona": {
+            "nombres": "walter alvaro",
+            "apellido_paterno": "arauco",
+            "apellido_materno": "vera",
+            "email": "walter.arauco@insalud.pe",
+            "celular": "901444444"
+        },
+        "especialidad": "dermatologia"
+    },
+    "estado": "en curso"
+}

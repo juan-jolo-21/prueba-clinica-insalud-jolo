@@ -1,0 +1,114 @@
+[
+    {
+        "id":1,
+        "fecha":"2025-03-21",
+        "motivo":"cualquiera-1",
+        "paciente":{
+            "id":9,
+            "persona":{
+                "nombres":"juan lorenzo",
+                "apellido_paterno":"gutierrez",
+                "apellido_materno":"jorgechagua",
+                "email":"juan.gutierrez@insalud.pe",
+                "celular":"900123456"
+            },
+            "estado":"activo"
+        },
+        "medico":{
+            "id":4,
+            "persona":{
+                "nombres":"eric adrian",
+                "apellido_paterno":"lazaro",
+                "apellido_materno":"llacua",
+                "email":"eric.lazaro@insalud.pe",
+                "celular":"900123400"
+            },
+            "especialidad":"cardiologia"
+        },
+        "estado":"programado"
+    },
+    {
+        "id": 4,
+        "fecha": "2025-09-28",
+        "motivo": "motivo-atención-24",
+        "paciente": {
+            "id": 18,
+            "persona": {
+                "nombres": "ashley elena",
+                "apellido_paterno": "barahona",
+                "apellido_materno": "carrillo",
+                "email": "ashley.barahona@insalud.pe",
+                "celular": "900777777"
+            },
+            "estado": "activo"
+        },
+        "medico": {
+            "id": 9,
+            "persona": {
+                "nombres": "jesus andres",
+                "apellido_paterno": "lujan",
+                "apellido_materno": "carrion",
+                "email": "jesus.lujan@insalud.pe",
+                "celular": "900888888"
+            },
+            "especialidad": "neurologia"
+        },
+        "estado": "en curso"
+    },
+    {
+        "id": 5,
+        "fecha": "2025-09-29",
+        "motivo": "motivo-atención-25",
+        "paciente": {
+            "id": 19,
+            "persona": {
+                "nombres": "luis miguel",
+                "apellido_paterno": "casas",
+                "apellido_materno": "moya",
+                "email": "luis.casas@insalud.pe",
+                "celular": "900999999"
+            },
+            "estado": "activo"
+        },
+        "medico": {
+            "id": 6,
+            "persona": {
+                "nombres": "eduardo axel",
+                "apellido_paterno": "pullo",
+                "apellido_materno": "pisco",
+                "email": "eduardo.pullo@insalud.pe",
+                "celular": "901000000"
+            },
+            "especialidad": "pediatria"
+        },
+        "estado": "finalizado"
+    },
+    {
+        "id": 6,
+        "fecha": "2025-09-30",
+        "motivo": "motivo-atención-26",
+        "paciente": {
+            "id": 20,
+            "persona": {
+                "nombres": "briana nicole",
+                "apellido_paterno": "jimenez",
+                "apellido_materno": "samillan",
+                "email": "briana.jimenez@insalud.pe",
+                "celular": "901111111"
+            },
+            "estado": "inactivo"
+        },
+        "medico": {
+            "id": 12,
+            "persona": {
+                "nombres": "alvaro daniel",
+                "apellido_paterno": "espiritu",
+                "apellido_materno": "inga",
+                "email": "alvaro.espiritu@insalud.pe",
+                "celular": "901222222"
+            },
+            "especialidad": "cardiologia"
+        },
+        "estado": "cancelado"
+    }
+]
